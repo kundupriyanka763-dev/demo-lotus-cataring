@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lotus Catering</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f9f9f9;color:#222;}
+
+/* HEADER */
+header{
+display:flex;justify-content:space-between;align-items:center;
+padding:15px 20px;background:#fff;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;top:0;z-index:100;
+}
+header h1{color:#d4af37;font-size:22px;}
+nav{display:flex;gap:15px;}
+nav a{color:#333;text-decoration:none;font-size:14px;}
+
+/* HERO */
+.hero{
+height:60vh;
+display:flex;flex-direction:column;
+align-items:center;justify-content:center;
+text-align:center;
+background:url('https://images.unsplash.com/photo-1555244162-803834f70033?w=1400&auto=format&fit=crop');
+background-size:cover;background-position:center;
+position:relative;
+}
+.hero::after{
+content:"";position:absolute;width:100%;height:100%;
+background:rgba(0,0,0,0.4);
+}
+.hero h2{
+position:relative;color:#fff;font-size:32px;
+animation:fadeUp 1s ease;
+}
+
+/* BUTTON */
+.hero-buttons{margin-top:15px;z-index:2;}
+.btn{
+display:inline-flex;align-items:center;gap:8px;
+padding:10px 16px;margin:5px;border-radius:25px;
+text-decoration:none;color:#fff;font-size:14px;
+}
+.call{background:#007bff;}
+.whatsapp{background:#25D366;}
+
+/* SECTION */
+.section{padding:35px 20px;text-align:center;}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+}
+.card{
+background:#fff;padding:10px;border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+.card img{
+width:100%;height:160px;
+object-fit:cover;border-radius:10px;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:10px;
+}
+.gallery img{
+width:100%;height:110px;
+object-fit:cover;border-radius:8px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+header{flex-direction:column;align-items:flex-start;padding:10px;}
+nav{width:100%;display:flex;justify-content:space-around;margin-top:8px;}
+nav a{font-size:12px;background:#f1f1f1;padding:6px 8px;border-radius:6px;}
+
+.hero{height:50vh;}
+.hero h2{font-size:20px;}
+
+.hero-buttons{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.btn{
+width:80%;
+text-align:center;
+font-size:13px;
+}
+
+.cards{grid-template-columns:repeat(2,1fr);}
+.card img{height:120px;}
+
+.gallery{grid-template-columns:repeat(3,1fr);}
+.gallery img{height:90px;}
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:15px;
+background:#fff;
+margin-top:30px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Lotus Catering</h1>
+<nav>
+<a href="#menu">Menu</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<h2>Premium Catering Service</h2>
+
+<div class="hero-buttons">
+<a href="tel:+91XXXXXXXXXX" class="btn call">📞 Call Now</a>
+<a href="https://wa.me/91XXXXXXXXXX" class="btn whatsapp">💬 WhatsApp</a>
+</div>
+
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+<h2>Our Services</h2>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=600&auto=format&fit=crop"><h3>Wedding Catering</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1529692236671-f1dc9cbdcf7b?w=600&auto=format&fit=crop"><h3>Buffet Service</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop"><h3>Event Catering</h3></div>
+</div>
+</section>
+
+<!-- MENU -->
+<section class="section" id="menu">
+<h2>Popular Menu</h2>
+<div class="cards">
+<div class="card"><h3>Chicken Biryani</h3></div>
+<div class="card"><h3>Mutton Curry</h3></div>
+<div class="card"><h3>Paneer Butter Masala</h3></div>
+<div class="card"><h3>Fish Fry</h3></div>
+<div class="card"><h3>Fried Rice</h3></div>
+<div class="card"><h3>Chilli Chicken</h3></div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+<h2>Live Catering Moments</h2>
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=400">
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=400">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400">
+<img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=400">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400">
+
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400">
+<img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=400">
+<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400">
+<img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400">
+<img src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?w=400">
+
+<img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400">
+<img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?w=400">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400">
+<img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400">
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+<h2>Contact</h2>
+<p>📞 +91 XXXXXXXX</p>
+<p>📍 Kolkata</p>
+</section>
+
+<footer>© Lotus Catering</footer>
+
+</body>
+</html>
